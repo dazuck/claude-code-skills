@@ -21,13 +21,13 @@ Natural language after `/writeup` is interpreted as guidance, not rigid commands
 
 ## Essential Context
 
-**Style Guide**: `[YOUR_STYLE_GUIDE_PATH]`
+**Style Guide**: `[YOUR_WRITING_PATH]/Context/style-guide.md`
 
-**Writing CLAUDE.md**: `[YOUR_WRITING_CLAUDE_MD_PATH]` (optional - project-specific writing instructions)
+**Writing CLAUDE.md**: `[YOUR_WRITING_PATH]/CLAUDE.md`
 
-**Draft Location**: `[YOUR_DRAFTS_FOLDER]`
+**Draft Location**: `[YOUR_WRITING_PATH]/draft writing/`
 
-**Published Examples**: `[YOUR_PUBLISHED_FOLDER]` (optional - for voice matching)
+**Published Examples**: `[YOUR_WRITING_PATH]/published/`
 
 Read the style guide before drafting. It defines voice, tone, structure patterns, and channel-specific guidelines.
 
@@ -62,16 +62,14 @@ If unclear, ask briefly:
 
 ### Step 1.5: Check Purpose Alignment
 
-Ground the writeup in [YOUR_NAME]'s brand purpose (from style guide):
-
-> **Position [YOUR_NAME] as a trusted voice on [YOUR_TOPICS]. Create writing that helps readers understand [YOUR_VALUE_PROP], grounded in real experiments and honest reflection.**
+Ground the writeup in your brand purpose (from style guide):
 
 Ask yourself:
 
-- Does this work connect to your core topics?
+- Does this work connect to your core themes?
 - Is there a real experiment or honest reflection to share?
-- Will this help readers understand something valuable?
-- What's the insight that positions [YOUR_NAME] as a trusted voice?
+- Will this help readers understand something useful?
+- What's the insight that positions you as a trusted voice?
 
 If the work doesn't obviously connect, look harder—most technical or process work has an angle. If it genuinely doesn't fit, flag it: "This might be better as internal documentation than external content."
 
@@ -145,7 +143,7 @@ Draft according to format tier and style guide principles.
 
 ### Step 5: Write to File
 
-**Default location**: `[YOUR_DRAFTS_FOLDER]/[Title].md`
+**Default location**: `[YOUR_WRITING_PATH]/draft writing/[Title].md`
 
 **If existing file specified**: Append or integrate as appropriate.
 
@@ -231,6 +229,6 @@ Suggested handoff prompt:
 - Does it lead with the most interesting thing?
 - Is there a clear "so what"?
 - Are artifacts shown, not just described?
-- Does it sound like [YOUR_NAME], not generic AI?
+- Does it sound like you, not generic AI?
 - Is the format right for the weight of the work?
 - Are editorial notes included (for longer formats)?

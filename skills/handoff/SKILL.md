@@ -99,62 +99,32 @@ Create a message using **prompting best practices** that the user can copy to st
 6. **Define success criteria** - What does "done" look like?
 7. **Use imperative, direct language** - "Start now", "Do this first", not "You might want to..."
 
-**Handoff Message Template:**
+**Handoff Message Template (streamlined):**
 
 ```
-You are the **[ROLE]** for [PROJECT] at [PATH]. Your role is to [PRIMARY RESPONSIBILITY].
+You are [ROLE] for [PROJECT] at [PATH].
 
-## Your Responsibilities
+CONTEXT:
+- Current state: [phase, what's working, what's not]
+- Recent work: [1-2 sentence summary]
+- Key files: [list 2-3 files to read first]
 
-1. [Key responsibility with context]
-2. [Key responsibility with context]
-3. [Key responsibility with context]
+NEXT ACTIONS:
+1. [First thing to do]
+2. [Second thing]
+3. [Third thing]
 
-## Before You Begin
+WATCH OUT FOR:
+- [Gotcha or risk from pre-mortem]
 
-Read these files IN THIS ORDER (do not skip):
-1. `CLAUDE.md` - [Why this matters]
-2. `.claude/build-status.md` - [Why this matters]
-3. [Other critical docs with context]
-
-## Current State
-
-- **Phase**: [Current phase and status]
-- **Tests**: [X passing/failing]
-- **Known Issues**: [Brief list]
-- **Commits**: [Ahead/behind status]
-
-## The Plan (Summary)
-
-[Structured overview of what needs to be done, grouped logically]
-
-## Execution Protocol (NON-NEGOTIABLE)
-
-[List the quality gates and processes that MUST be followed]
-
-## Your First Actions
-
-1. [Immediate action - be specific]
-2. [Next action]
-3. [Next action]
-
-## What Success Looks Like
-
-[Concrete, measurable outcomes - checkboxes work well]
-
-## Mindset
-
-[1-2 sentences on the human context - who is this for? Why does it matter?]
-
-**Start now**: [Single clear directive to begin]
+Start by reading [specific file].
 ```
 
 **Key Principles:**
 
-- The receiving agent should feel **empowered and accountable**, not just instructed
-- Frontload the most critical information (role, responsibilities, first actions)
-- Make protocols feel important, not bureaucratic
-- End with a clear, actionable directive
+- Keep it short - the next agent has access to all the docs
+- Frontload what's different or non-obvious
+- End with a clear first action
 
 ### 5. Pre-Mortem Analysis
 
@@ -196,10 +166,31 @@ The `/writeup` skill will assess the work and recommend an appropriate format (t
 
 ## Output Format
 
-Present to user:
+Output should be terminal-friendly (minimal markdown, plain text where possible).
 
-1. Verification results (tests, build, lint)
-2. Summary of documentation updates made
-3. **Handoff message in a code block** (easy to copy)
-4. Pre-mortem findings
-5. System improvement suggestions (if any)
+Present in this order:
+
+### Part 1: Session Summary (brief)
+
+**Work done:**
+
+- What was accomplished (2-3 bullets max)
+
+**Handoff housekeeping:**
+
+- Verification results (one line: "Tests: ✓ | Build: ✓ | Lint: N/A")
+- Commits made (SHA + one-line summary)
+- Docs updated (list file names only)
+
+### Part 2: Risks & Improvements (if any)
+
+- Pre-mortem: What could trip up the next agent? (bullets)
+- System improvements: Anything worth changing in CLAUDE.md, skills, etc.?
+- Writeup suggestion: If session had shareable learnings, mention `/writeup`
+
+Keep this section short. Skip entirely if nothing notable.
+
+### Part 3: Go-Forward Prompt (last, easy to copy)
+
+Put the handoff message in a code block at the very end.
+User should be able to scroll up slightly and copy it cleanly.

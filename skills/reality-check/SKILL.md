@@ -1,9 +1,9 @@
 ---
-name: strategic-pressure-test
-description: Strategic sparring partner for pressure testing high-leverage work. Identifies major gaps in plans, strategies, content, and communications. Domain-smart advisor, not nitpicker.
+name: reality-check
+description: Find the gaps in your plan before your stakeholders do. Pressure tests plans, strategies, and communications. Domain-smart advisor, not nitpicker.
 ---
 
-# Strategic Pressure Test
+# Reality Check
 
 ## Core Purpose
 

@@ -47,7 +47,7 @@ Create `~/.claude/sync-skills-config.md`:
 
 ### Personal Name
 
-- Find: `Danny` (or your name)
+- Find: `Alex` (or your name)
 - Replace with: `[YOUR_NAME]`
 
 ### Personal Paths
@@ -55,15 +55,15 @@ Create `~/.claude/sync-skills-config.md`:
 | Pattern                                           | Replacement             |
 | ------------------------------------------------- | ----------------------- |
 | `~/Library/Mobile Documents/com~apple~CloudDocs/` | `~/your-cloud-storage/` |
-| `/Users/dazuck/`                                  | `/Users/[username]/`    |
+| `/Users/yourname/`                                | `/Users/[username]/`    |
 | (add your patterns)                               |                         |
 
 ### Private URLs
 
-| Pattern                                      | Replacement         |
-| -------------------------------------------- | ------------------- |
-| `https://flat-agustinia-3f3.notion.site/...` | `[YOUR_NOTION_URL]` |
-| (add your URLs)                              |                     |
+| Pattern                                  | Replacement         |
+| ---------------------------------------- | ------------------- |
+| `https://your-workspace.notion.site/...` | `[YOUR_NOTION_URL]` |
+| (add your URLs)                          |                     |
 
 ## Files to Exclude
 

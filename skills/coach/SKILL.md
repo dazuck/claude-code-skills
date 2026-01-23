@@ -89,10 +89,13 @@ A clear statement of:
 Draw from all available sources as appropriate:
 
 - **Claude's built-in knowledge** - Foundation for established domains
-- **Personal knowledge archives** - If you maintain a knowledge base, configure the path in `~/.claude/coaching-resources.md`. Example structure:
-  - `Wisdom/Thinking & mental models/` - Mental model files
-  - `Wisdom/Domains of wisdom/` - Domain-specific wisdom
-  - `Reading/` - Book notes and reading reflections
+- **Personal knowledge archives** - User's collected learnings at `[YOUR_KNOWLEDGE_BASE]`:
+  - Mental model files
+  - Domain-specific wisdom
+  - Practical skill guides
+  - Collected quotes and insights
+  - Book notes and reading reflections
+  - Past coaching notes and development work
 - **Prior conversations** - Relevant context from past sessions (via episodic memory)
 - **Team and organizational context** - Local knowledge, team info, available MCPs
 - **Web research** - Current best practices, case studies, expert perspectives
