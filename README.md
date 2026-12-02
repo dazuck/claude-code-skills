@@ -1,3 +1,5 @@
+> **Archived.** These skills are out of date. Current versions live in [github.com/dazuck/skills](https://github.com/dazuck/skills), one folder per skill.
+
 # Claude Code Skills
 
 A collection of skills for [Claude Code](https://claude.ai/code) - Anthropic's official CLI for Claude.
